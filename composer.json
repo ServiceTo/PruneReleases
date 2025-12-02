@@ -1,0 +1,43 @@
+{
+    "name": "service-to/prune-releases",
+    "description": "A Laravel package for automatically pruning old deployment releases while preserving the current symlinked release",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "ServiceTo",
+            "email": "info@service.to"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "illuminate/console": "^8.0|^9.0|^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^7.0|^8.0|^9.0",
+        "phpunit/phpunit": "^9.5|^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ServiceTo\\PruneReleases\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ServiceTo\\PruneReleases\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ServiceTo\\PruneReleases\\PruneReleasesServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
